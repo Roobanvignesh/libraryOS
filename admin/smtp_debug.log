@@ -1,0 +1,198 @@
+2026-02-14 08:08:45: SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-2ad1aadc729sm9933655ad.64 - gsmtp
+
+2026-02-14 08:08:45: CLIENT -> SERVER: EHLO localhost
+
+2026-02-14 08:08:46: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [115.97.98.161]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-02-14 08:08:46: CLIENT -> SERVER: AUTH LOGIN
+
+2026-02-14 08:08:46: SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-02-14 08:08:46: CLIENT -> SERVER: [credentials hidden]
+2026-02-14 08:08:46: SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-02-14 08:08:46: CLIENT -> SERVER: [credentials hidden]
+2026-02-14 08:08:47: SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2ad1aadc729sm9933655ad.64 - gsmtp
+
+2026-02-14 08:08:47: SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2ad1aadc729sm9933655ad.64 - gsmtp
+
+2026-02-14 08:08:47: SMTP Error: Could not authenticate.
+2026-02-14 08:08:47: CLIENT -> SERVER: QUIT
+
+2026-02-14 08:08:47: SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-2ad1aadc729sm9933655ad.64 - gsmtp
+
+2026-02-14 08:08:47: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2026-02-14 08:08:47: SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-2ad1a73c6easm12637915ad.39 - gsmtp
+
+2026-02-14 08:08:47: CLIENT -> SERVER: EHLO localhost
+
+2026-02-14 08:08:48: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [115.97.98.161]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-02-14 08:08:48: CLIENT -> SERVER: AUTH LOGIN
+
+2026-02-14 08:08:48: SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-02-14 08:08:48: CLIENT -> SERVER: [credentials hidden]
+2026-02-14 08:08:48: SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-02-14 08:08:48: CLIENT -> SERVER: [credentials hidden]
+2026-02-14 08:08:48: SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2ad1a73c6easm12637915ad.39 - gsmtp
+
+2026-02-14 08:08:48: SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2ad1a73c6easm12637915ad.39 - gsmtp
+
+2026-02-14 08:08:48: SMTP Error: Could not authenticate.
+2026-02-14 08:08:48: CLIENT -> SERVER: QUIT
+
+2026-02-14 08:08:49: SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-2ad1a73c6easm12637915ad.39 - gsmtp
+
+2026-02-14 08:08:49: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2026-02-14 08:08:49: SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 41be03b00d2f7-c6e52fcfbf2sm1090480a12.5 - gsmtp
+
+2026-02-14 08:08:49: CLIENT -> SERVER: EHLO localhost
+
+2026-02-14 08:08:49: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [115.97.98.161]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-02-14 08:08:49: CLIENT -> SERVER: AUTH LOGIN
+
+2026-02-14 08:08:50: SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-02-14 08:08:50: CLIENT -> SERVER: [credentials hidden]
+2026-02-14 08:08:50: SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-02-14 08:08:50: CLIENT -> SERVER: [credentials hidden]
+2026-02-14 08:08:51: SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c6e52fcfbf2sm1090480a12.5 - gsmtp
+
+2026-02-14 08:08:51: SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c6e52fcfbf2sm1090480a12.5 - gsmtp
+
+2026-02-14 08:08:51: SMTP Error: Could not authenticate.
+2026-02-14 08:08:51: CLIENT -> SERVER: QUIT
+
+2026-02-14 08:08:51: SERVER -> CLIENT: 221 2.0.0 closing connection 41be03b00d2f7-c6e52fcfbf2sm1090480a12.5 - gsmtp
+
+2026-02-14 08:08:51: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2026-02-14 08:11:42: SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-2ad1a72e444sm12169975ad.34 - gsmtp
+
+2026-02-14 08:11:42: CLIENT -> SERVER: EHLO localhost
+
+2026-02-14 08:11:43: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [115.97.98.161]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-02-14 08:11:43: CLIENT -> SERVER: AUTH LOGIN
+
+2026-02-14 08:11:43: SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-02-14 08:11:43: CLIENT -> SERVER: [credentials hidden]
+2026-02-14 08:11:43: SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-02-14 08:11:43: CLIENT -> SERVER: [credentials hidden]
+2026-02-14 08:11:44: SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2ad1a72e444sm12169975ad.34 - gsmtp
+
+2026-02-14 08:11:44: SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2ad1a72e444sm12169975ad.34 - gsmtp
+
+2026-02-14 08:11:44: SMTP Error: Could not authenticate.
+2026-02-14 08:11:44: CLIENT -> SERVER: QUIT
+
+2026-02-14 08:11:44: SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-2ad1a72e444sm12169975ad.34 - gsmtp
+
+2026-02-14 08:11:44: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2026-02-14 08:11:44: SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-2ad1aaeb759sm9592575ad.83 - gsmtp
+
+2026-02-14 08:11:44: CLIENT -> SERVER: EHLO localhost
+
+2026-02-14 08:11:44: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [115.97.98.161]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-02-14 08:11:44: CLIENT -> SERVER: AUTH LOGIN
+
+2026-02-14 08:11:45: SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-02-14 08:11:45: CLIENT -> SERVER: [credentials hidden]
+2026-02-14 08:11:45: SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-02-14 08:11:45: CLIENT -> SERVER: [credentials hidden]
+2026-02-14 08:11:45: SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2ad1aaeb759sm9592575ad.83 - gsmtp
+
+2026-02-14 08:11:45: SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2ad1aaeb759sm9592575ad.83 - gsmtp
+
+2026-02-14 08:11:45: SMTP Error: Could not authenticate.
+2026-02-14 08:11:45: CLIENT -> SERVER: QUIT
+
+2026-02-14 08:11:46: SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-2ad1aaeb759sm9592575ad.83 - gsmtp
+
+2026-02-14 08:11:46: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting
+2026-02-14 08:11:46: SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 41be03b00d2f7-c6e532fa2e5sm1124791a12.26 - gsmtp
+
+2026-02-14 08:11:46: CLIENT -> SERVER: EHLO localhost
+
+2026-02-14 08:11:46: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [115.97.98.161]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+2026-02-14 08:11:46: CLIENT -> SERVER: AUTH LOGIN
+
+2026-02-14 08:11:47: SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2026-02-14 08:11:47: CLIENT -> SERVER: [credentials hidden]
+2026-02-14 08:11:47: SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2026-02-14 08:11:47: CLIENT -> SERVER: [credentials hidden]
+2026-02-14 08:11:47: SERVER -> CLIENT: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c6e532fa2e5sm1124791a12.26 - gsmtp
+
+2026-02-14 08:11:47: SMTP ERROR: Password command failed: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c6e532fa2e5sm1124791a12.26 - gsmtp
+
+2026-02-14 08:11:47: SMTP Error: Could not authenticate.
+2026-02-14 08:11:47: CLIENT -> SERVER: QUIT
+
+2026-02-14 08:11:48: SERVER -> CLIENT: 221 2.0.0 closing connection 41be03b00d2f7-c6e532fa2e5sm1124791a12.26 - gsmtp
+
+2026-02-14 08:11:48: SMTP connect() failed. https://github.com/PHPMailer/PHPMailer/wiki/Troubleshooting

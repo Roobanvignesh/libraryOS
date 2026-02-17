@@ -1,0 +1,502 @@
+﻿/* =============================================================
+   MODERN DESIGN SYSTEM - LIBRARYOS
+   Aesthetics: Premium, Clean, Glassmorphism, Modern Typography
+   ============================================================ */
+
+/* Import Modern Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    /* Color Palette - Sophisticated Midnight & Azure */
+    --primary: #1e293b;        /* Midnight Slate */
+    --primary-hover: #0f172a;
+    --secondary: #3b82f6;      /* Bright Azure */
+    --accent: #06b6d4;         /* Vibrant Cyan */
+    
+    /* Semantic Colors */
+    --success: #10b981;
+    --info: #0ea5e9;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    
+    /* Backgrounds */
+    --bg-body: #f1f5f9;
+    --bg-card: #ffffff;
+    --bg-glass: rgba(255, 255, 255, 0.9);
+    
+    /* Borders & Shadows */
+    --border-color: rgba(226, 232, 240, 0.8);
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    
+    /* Typography */
+    --font-main: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    
+    /* Radii */
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --radius-full: 9999px;
+}
+
+/* =============================================================
+   GENERAL RESET & BASE STYLES
+   ============================================================ */
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--bg-body);
+    color: #1e293b;
+    line-height: 1.6;
+    height: 100%;
+    margin: 0;
+    transition: background-color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    color: #0f172a;
+}
+
+a {
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+/* =============================================================
+   UTILITY CLASSES - GLASSMORPHISM & CARDS
+   ============================================================ */
+
+.modern-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    padding: 24px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.modern-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.glass-morphism {
+    background: var(--bg-glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: var(--radius-md);
+}
+
+.glass-panel {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: var(--shadow-xl);
+}
+
+/* =============================================================
+   NAVBAR & HEADER RE-STYLING (Unified Single Bar)
+   ============================================================ */
+
+.header-container {
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar {
+    min-height: auto;
+    border: none !important;
+    margin-bottom: 0 !important;
+}
+
+.menu-section {
+    background: rgba(255, 255, 255, 0.9) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-color) !important;
+    box-shadow: var(--shadow-sm);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 5px 0;
+}
+
+.navbar-brand {
+    height: auto;
+    padding: 0;
+}
+
+#menu-top {
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+#menu-top li {
+    list-style: none;
+}
+
+#menu-top a {
+    color: #475569 !important;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 10px 18px !important;
+    border-radius: var(--radius-sm);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#menu-top a:hover {
+    color: var(--secondary) !important;
+    background: rgba(59, 130, 246, 0.08);
+    transform: translateY(-1px);
+}
+
+.menu-top-active {
+    color: var(--secondary) !important;
+    background: rgba(59, 130, 246, 0.1) !important;
+}
+
+/* =============================================================
+   BUTTONS - PREMIUM LOOK
+   ============================================================ */
+
+.btn {
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    padding: 12px 24px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: none;
+    box-shadow: var(--shadow-sm);
+}
+
+.btn-info, .btn-primary {
+    background: var(--secondary);
+    color: white !important;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    filter: brightness(1.1);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+/* =============================================================
+   CONTENT WRAPPER & LAYOUT
+   ============================================================ */
+
+.content-wrapper {
+    margin-top: 50px;
+    padding-bottom: 100px;
+}
+
+.header-line {
+    font-weight: 800;
+    font-size: 28px;
+    letter-spacing: -0.5px;
+    border-bottom: 4px solid var(--primary);
+    display: inline-block;
+    padding-bottom: 10px;
+    margin-bottom: 40px;
+}
+
+/* =============================================================
+   CAROUSEL MODERNIZATION
+   ============================================================ */
+
+.carousel-inner {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-xl);
+}
+
+.carousel-indicators li {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin: 0 5px;
+    background: rgba(255, 255, 255, 0.5);
+    border: none;
+}
+
+.carousel-indicators .active {
+    width: 30px;
+    border-radius: 10px;
+    background: #fff;
+}
+
+/* =============================================================
+   FORMS - CLEAN & FUNCTIONAL
+   ============================================================ */
+
+.form-control {
+    border-radius: var(--radius-sm);
+    border: 1px solid #d1d5db;
+    padding: 12px 16px;
+    height: auto;
+    font-size: 15px;
+    transition: all 0.3s border-color ease;
+}
+
+.form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+    outline: none;
+}
+
+.panel {
+    border: none;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    background: var(--bg-card);
+}
+
+.panel-info > .panel-heading {
+    background: var(--primary);
+    color: white;
+    font-weight: 700;
+    border: none;
+    padding: 20px;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* =============================================================
+   FOOTER (Modern Horizontal Architecture)
+   ============================================================ */
+
+.footer-section {
+    padding: 20px 0;
+    background: rgba(255, 255, 255, 0.8) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid var(--border-color) !important;
+    margin-top: 80px;
+}
+
+.footer-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-brand-mark {
+    font-weight: 800;
+    color: var(--primary);
+    font-size: 18px;
+    letter-spacing: -0.5px;
+}
+
+.footer-copyright-text {
+    font-size: 13px;
+    color: #64748b;
+    font-weight: 600;
+}
+
+.footer-nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-nav-links a {
+    color: #94a3b8 !important;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+.footer-nav-links a:hover {
+    color: var(--primary) !important;
+}
+
+@media (max-width: 768px) {
+    .footer-row {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
+
+/* =============================================================
+   ANIMATIONS
+   ============================================================ */
+
+@keyframes fadeInScale {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUpFade {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.modern-fade-in {
+    animation: fadeInScale 0.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.slide-up-fade {
+    animation: slideUpFade 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+/* Table Refinements */
+.modern-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    margin-top: -10px;
+}
+
+.modern-table thead th {
+    background: #f8fafc;
+    color: #64748b;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+    padding: 15px 20px;
+    border: none;
+}
+
+.modern-table tbody tr {
+    background: white;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+}
+
+.modern-table tbody tr:hover {
+    transform: scale(1.01);
+    box-shadow: var(--shadow-md);
+}
+
+.modern-table tbody td {
+    padding: 20px;
+    border: none;
+    vertical-align: middle;
+}
+
+.modern-table tbody tr td:first-child {
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+.modern-table tbody tr td:last-child {
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+/* Status Badges */
+.badge-status {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: 800;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.badge-pending {
+    background: rgba(245, 158, 11, 0.1);
+    color: var(--warning);
+}
+
+.badge-returned {
+    background: rgba(16, 185, 129, 0.1);
+    color: var(--success);
+}
+
+/* =============================================================
+   PERFECTION UTILITIES - ALERTS, STATES & MODALS
+   ============================================================ */
+
+/* Custom Alert System */
+.modern-alert {
+    padding: 16px 20px;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid transparent;
+    animation: slideUpFade 0.4s ease forwards;
+}
+
+.modern-alert-success {
+    background: rgba(16, 185, 129, 0.1);
+    color: var(--success);
+    border-color: rgba(16, 185, 129, 0.2);
+}
+
+.modern-alert-error {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--danger);
+    border-color: rgba(239, 68, 68, 0.2);
+}
+
+/* Empty State Illustration */
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #64748b;
+}
+
+.empty-state i {
+    font-size: 64px;
+    margin-bottom: 20px;
+    opacity: 0.3;
+}
+
+.empty-state h3 {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* Responsive Table Refinements */
+@media (max-width: 768px) {
+    .modern-table thead {
+        display: none;
+    }
+    .modern-table tbody tr {
+        display: block;
+        margin-bottom: 20px;
+    }
+    .modern-table tbody td {
+        display: flex;
+        justify-content: space-between;
+        padding: 12px 20px;
+        text-align: right;
+        border-bottom: 1px solid #f1f5f9;
+        min-height: 45px;
+    }
+    .modern-table tbody td::before {
+        content: attr(data-label);
+        font-weight: 800;
+        text-transform: uppercase;
+        font-size: 11px;
+        color: #94a3b8;
+        text-align: left;
+    }
+}
